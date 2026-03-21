@@ -23,7 +23,7 @@ A comunicação entre as redes é feita por um roteador, garantindo organizaçã
 
 ---
 
-## ⚙️ Componentes Utilizados
+## Componentes Utilizados
 
 * 1 Roteador (Cisco 1941)
 * 2 Switches (2960-24TT)
@@ -32,7 +32,7 @@ A comunicação entre as redes é feita por um roteador, garantindo organizaçã
 
 ---
 
-## 🌐 Configuração de Rede
+## Configuração de Rede
 
 ### 🔹 Interface do Roteador
 
@@ -50,19 +50,19 @@ no shutdown
 
 ### 🔹 Configuração dos Hosts
 
-#### 🖥️ REDE-ADM
+#### REDE-ADM
 
 * IP: 192.168.0.X
 * Gateway: 192.168.0.1
 
-#### 💻 REDE-TI
+#### REDE-TI
 
 * IP: 192.168.1.X
 * Gateway: 192.168.1.1
 
 ---
 
-## 🔄 Testes Realizados
+## Testes Realizados
 
 * ✅ Ping entre dispositivos da mesma rede
 * ✅ Ping entre redes diferentes (via roteador)
@@ -79,9 +79,8 @@ no shutdown
 
 ---
 
----
 
-## 👨‍💻 Autor
+## Autor
 
 **Ariel Sousa**
 📧 [ariel.sousa@gmail.com](mailto:ariel.sousadev@gmail.com)
