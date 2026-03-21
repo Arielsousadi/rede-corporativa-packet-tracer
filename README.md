@@ -20,9 +20,6 @@ A comunicação entre as redes é feita por um roteador, garantindo organizaçã
 
 ---
 
-
----
-
 ## Componentes Utilizados
 
 * 1 Roteador (Cisco 1941)
@@ -83,7 +80,7 @@ no shutdown
 ## Autor
 
 **Ariel Sousa**
-📧 [ariel.sousa@gmail.com](mailto:ariel.sousadev@gmail.com)
+📧 [ariel.sousadev@gmail.com](mailto:ariel.sousadev@gmail.com)
 🔗 [www.linkedin.com/in/ariel-sousa-3265b03b5](http://www.linkedin.com/in/ariel-sousa-3265b03b5)
 
 ---
