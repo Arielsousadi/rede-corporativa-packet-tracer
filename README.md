@@ -20,12 +20,6 @@ A comunicação entre as redes é feita por um roteador, garantindo organizaçã
 
 ---
 
-## Topologia da Rede
-
-```
-<img width="766" height="323" alt="Projeto de Rede com Segmentação" src="https://github.com/user-attachments/assets/064c2366-7027-46fe-98ec-93ffb3b7f00d" />
-
-```
 
 ---
 
@@ -80,6 +74,8 @@ no shutdown
 ## 📷 Preview do Projeto
 
 > Topologia criada no Cisco Packet Tracer com segmentação entre setores ADM e TI.
+> <img width="766" height="323" alt="Projeto de Rede com Segmentação" src="https://github.com/user-attachments/assets/eff9df16-f612-479f-a94d-66ab286eb0b6" />
+
 
 ---
 
